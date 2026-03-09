@@ -1,0 +1,48 @@
+/target/
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ / VS Code (safe to include)
+/.idea/
+*.iml
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local secrets (keep your real config committed separately)
+**/*local*.properties
+**/*secret*.properties
+
+# Eclipse Project Files
+.classpath
+.project
+.settings/
+.sts4-cache/
+.springBeans
+.recommenders/
+.apt_generated/
+.factorypath
+*.launch
+ 
+# Build Artifacts
+target/
+build/
+bin/
+*.class
+ 
+EmployeeManagementSystem/
+ 
+.metadata/
+ 
+SpringDemo/
+ 
+Servers/
